@@ -7,10 +7,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/messaging"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/storage"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/types"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/messaging"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/storage"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/types"
 )
 
 const (

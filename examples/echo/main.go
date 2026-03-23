@@ -8,7 +8,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk"
 )
 
 // EchoAgent is a simple agent that echoes back the user's message.

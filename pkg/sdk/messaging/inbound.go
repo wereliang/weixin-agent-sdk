@@ -4,7 +4,7 @@ package messaging
 import (
 	"sync"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
 )
 
 // contextTokenStore holds context tokens per account+user.

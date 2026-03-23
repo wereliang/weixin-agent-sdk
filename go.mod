@@ -1,4 +1,4 @@
-module github.com/user/weixin-agent-sdk
+module github.com/wereliang/weixin-agent-sdk
 
 go 1.21
 

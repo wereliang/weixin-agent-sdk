@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
 )
 
 const (

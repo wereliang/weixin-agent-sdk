@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/storage"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/storage"
 )
 
 // AccountData holds per-account credentials.

@@ -69,7 +69,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/user/weixin-agent-sdk/pkg/sdk"
+    "github.com/wereliang/weixin-agent-sdk/pkg/sdk"
 )
 
 type MyAgent struct{}

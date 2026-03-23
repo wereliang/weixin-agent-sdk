@@ -7,9 +7,9 @@ import (
 
 	qrterminal "github.com/mdp/qrterminal/v3"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/auth"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/monitor"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/auth"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/monitor"
 )
 
 // LoginOptions holds options for QR code login.

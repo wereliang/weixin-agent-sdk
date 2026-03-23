@@ -2,7 +2,7 @@
 package sdk
 
 import (
-	"github.com/user/weixin-agent-sdk/pkg/sdk/types"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/types"
 )
 
 // Re-export types for convenience

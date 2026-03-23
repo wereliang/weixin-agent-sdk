@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
 )
 
 // SlashCommandResult holds the result of a slash command.

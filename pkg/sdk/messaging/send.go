@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/cdn"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/cdn"
 )
 
 // GenerateClientID generates a unique client ID.

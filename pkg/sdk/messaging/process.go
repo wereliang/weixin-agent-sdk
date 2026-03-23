@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/user/weixin-agent-sdk/pkg/sdk/api"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/cdn"
-	"github.com/user/weixin-agent-sdk/pkg/sdk/types"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/api"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/cdn"
+	"github.com/wereliang/weixin-agent-sdk/pkg/sdk/types"
 )
 
 const mediaTempDir = "/tmp/weixin-agent/media"
